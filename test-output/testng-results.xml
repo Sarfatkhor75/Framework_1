@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-07-20T11:00:46 IST" name="Default suite" finished-at="2025-07-20T11:01:22 IST" duration-ms="35854">
+    <groups>
+    </groups>
+    <test started-at="2025-07-20T11:00:46 IST" name="Default test" finished-at="2025-07-20T11:01:22 IST" duration-ms="35854">
+      <class name="SatyajitOjha.SubmitOrder">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:SatyajitOjha.SubmitOrder@235834f2]" started-at="2025-07-20T11:00:46 IST" name="launchApplication" finished-at="2025-07-20T11:01:01 IST" duration-ms="14899" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:SatyajitOjha.SubmitOrder@235834f2]" started-at="2025-07-20T11:01:01 IST" name="submitOrder" data-provider="getData" finished-at="2025-07-20T11:01:05 IST" duration-ms="3882" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{name=ojha@xyz.com, itemname=ZARA COAT 3, password=Password123}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="close()[pri:0, instance:SatyajitOjha.SubmitOrder@235834f2]" started-at="2025-07-20T11:01:05 IST" name="close" finished-at="2025-07-20T11:01:05 IST" duration-ms="70" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:SatyajitOjha.SubmitOrder@235834f2]" started-at="2025-07-20T11:01:05 IST" name="launchApplication" finished-at="2025-07-20T11:01:10 IST" duration-ms="5465" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:SatyajitOjha.SubmitOrder@235834f2]" started-at="2025-07-20T11:01:10 IST" name="submitOrder" data-provider="getData" finished-at="2025-07-20T11:01:13 IST" duration-ms="3219" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{name=devil@xyz.com, itemname=IPHONE 13 PRO, password=123Password}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="close()[pri:0, instance:SatyajitOjha.SubmitOrder@235834f2]" started-at="2025-07-20T11:01:13 IST" name="close" finished-at="2025-07-20T11:01:13 IST" duration-ms="65" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:SatyajitOjha.SubmitOrder@235834f2]" started-at="2025-07-20T11:01:13 IST" name="launchApplication" finished-at="2025-07-20T11:01:17 IST" duration-ms="3224" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="Orderhistroy(java.util.HashMap)[pri:0, instance:SatyajitOjha.SubmitOrder@235834f2]" started-at="2025-07-20T11:01:17 IST" name="Orderhistroy" data-provider="getData" finished-at="2025-07-20T11:01:17 IST" depends-on-methods="SatyajitOjha.SubmitOrder.submitOrder" duration-ms="644" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{name=ojha@xyz.com, itemname=ZARA COAT 3, password=Password123}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Orderhistroy -->
+        <test-method is-config="true" signature="close()[pri:0, instance:SatyajitOjha.SubmitOrder@235834f2]" started-at="2025-07-20T11:01:17 IST" name="close" finished-at="2025-07-20T11:01:17 IST" duration-ms="69" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:SatyajitOjha.SubmitOrder@235834f2]" started-at="2025-07-20T11:01:17 IST" name="launchApplication" finished-at="2025-07-20T11:01:21 IST" duration-ms="3482" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="Orderhistroy(java.util.HashMap)[pri:0, instance:SatyajitOjha.SubmitOrder@235834f2]" started-at="2025-07-20T11:01:21 IST" name="Orderhistroy" data-provider="getData" finished-at="2025-07-20T11:01:22 IST" depends-on-methods="SatyajitOjha.SubmitOrder.submitOrder" duration-ms="653" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{name=devil@xyz.com, itemname=IPHONE 13 PRO, password=123Password}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Orderhistroy -->
+        <test-method is-config="true" signature="close()[pri:0, instance:SatyajitOjha.SubmitOrder@235834f2]" started-at="2025-07-20T11:01:22 IST" name="close" finished-at="2025-07-20T11:01:22 IST" duration-ms="68" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+      </class> <!-- SatyajitOjha.SubmitOrder -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
