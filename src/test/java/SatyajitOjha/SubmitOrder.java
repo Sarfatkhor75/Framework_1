@@ -70,13 +70,8 @@ public class SubmitOrder extends BaseTest {
 		AssertJUnit.assertTrue(c);
 	}
 	
-	public String getScreenshot(String testcase) throws IOException {
-		TakesScreenshot ts=(TakesScreenshot)d;
-		File source=ts.getScreenshotAs(OutputType.FILE);
-		File file=new File(System.getProperty("user.dir")+"//reports//"+testcase+".png");
-		FileUtils.copyFile(source, file);
-		return System.getProperty("user.dir")+"//reports//"+testcase+".png";
-	}
+	
+	
 	@DataProvider
 	
 	public Object[][] getData() throws IOException{

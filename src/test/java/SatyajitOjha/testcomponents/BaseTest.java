@@ -10,6 +10,8 @@ import java.util.List;
 import java.util.Properties;
 
 import org.apache.commons.io.FileUtils;
+import org.openqa.selenium.OutputType;
+import org.openqa.selenium.TakesScreenshot;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.testng.annotations.AfterMethod;
@@ -51,6 +53,14 @@ public class BaseTest {
 		List<HashMap<String, String>> data = mapper.readValue(json, new TypeReference<List<HashMap<String, String>>>() {
 		});
 		return data;
+	}
+	
+	public String getScreenshot(String testcase,WebDriver d) throws IOException {
+		TakesScreenshot ts=(TakesScreenshot)d;
+		File source=ts.getScreenshotAs(OutputType.FILE);
+		File file=new File(System.getProperty("user.dir")+"//reports//"+testcase+".png");
+		FileUtils.copyFile(source, file);
+		return System.getProperty("user.dir")+"//reports//"+testcase+".png";
 	}
 
 	@BeforeMethod
