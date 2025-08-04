@@ -1,4 +1,4 @@
-package SatyajitOjha;
+package SatyajitOjha.test;
 
 import org.testng.annotations.DataProvider;
 import org.testng.annotations.Test;
@@ -31,37 +31,11 @@ import org.testng.annotations.Test;
 import SatyajitOjha.pageobjects.*;
 import SatyajitOjha.testcomponents.BaseTest;
 
-public class SubmitOrder extends BaseTest {
+public class Errorvalidation extends BaseTest {
 
      //String itemname = "ZARA COAT 3";
 
 	@Test(dataProvider="getData")
-
-	public void submitOrder(HashMap<String,String> input) throws IOException, InterruptedException {
-
-//		WebDriverWait w = new WebDriverWait(d, Duration.ofSeconds(10));
-
-//		Landingpage landpage = new Landingpage(d);
-//		landpage.site();
-//		Landingpage landpage=launchApplication();
-		Products prd = landpage.login(input.get("name"), input.get("password"));
-		d.manage().timeouts().implicitlyWait(Duration.ofSeconds(5));
-		prd.addProducttocart(input.get("itemname"));
-
-		Cartpage pg = prd.gotocart();
-
-		boolean a = pg.cart(input.get("itemname"));
-		AssertJUnit.assertTrue(a);
-		Checkoutpage cop = pg.gotocheckout();
-
-		cop.country();
-		Confirmationpage cp = cop.gotoconfirmationpage();
-
-		String Headline = cp.getHeadline();
-		AssertJUnit.assertEquals(Headline, "THANKYOU FOR THE ORDER.");
-	}
-
-	@Test(dependsOnMethods = { "submitOrder" },dataProvider="getData")
 	     
 	public void Orderhistroy(HashMap<String,String> input) throws InterruptedException {
 		Products prd = landpage.login(input.get("name"), input.get("password"));

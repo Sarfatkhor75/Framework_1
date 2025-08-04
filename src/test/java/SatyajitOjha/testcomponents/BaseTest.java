@@ -63,7 +63,7 @@ public class BaseTest {
 		return System.getProperty("user.dir")+"//reports//"+testcase+".png";
 	}
 
-	@BeforeMethod
+	@BeforeMethod(alwaysRun=true)
 
 	public Landingpage launchApplication() throws IOException {
 		d = intialDriver();

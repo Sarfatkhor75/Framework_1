@@ -29,15 +29,15 @@ public class Listeners implements ITestListener{
 	@Override
 	public void onTestFailure(ITestResult result) {
 		// TODO Auto-generated method stub
-//		test.fail(result.getThrowable());
-//		d=(WebDriver) result.getTestClass().getRealClass().getField("d").get(result.getInstance());
-//		String filepath=null;
-//		filepath=getScreenshot(result.getMethod().getMethodName(),d);
-//				
-//		test.addScreenCaptureFromPath(null, null);
-//		//ITestListener.super.onTestFailure(result);
+		test.fail(result.getThrowable());
+		d=(WebDriver) result.getTestClass().getRealClass().getField("d").get(result.getInstance());
+		String filepath=null;
+		filepath=getScreenshot(result.getMethod().getMethodName(),d);
+				
+		test.addScreenCaptureFromPath(null, null);
+		ITestListener.super.onTestFailure(result);
+	
 	}
-
 	@Override
 	public void onTestSkipped(ITestResult result) {
 		// TODO Auto-generated method stub
