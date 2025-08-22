@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+<testng-results ignored="0" total="4" passed="1" failed="3" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-08-02T13:33:45 IST" name="Suite" finished-at="2025-08-02T13:33:57 IST" duration-ms="12090">
+  <suite started-at="2025-08-18T12:43:40 IST" name="Suite" finished-at="2025-08-18T12:44:04 IST" duration-ms="24467">
     <groups>
     </groups>
-    <test started-at="2025-08-02T13:33:45 IST" name="error validation" finished-at="2025-08-02T13:33:52 IST" duration-ms="6870">
-      <class name="SatyajitOjha.Errorvalidation">
-        <test-method is-config="true" signature="launchApplication()[pri:0, instance:SatyajitOjha.Errorvalidation@2aceadd4]" started-at="2025-08-02T13:33:45 IST" name="launchApplication" finished-at="2025-08-02T13:33:49 IST" duration-ms="3567" status="PASS">
+    <test started-at="2025-08-18T12:43:40 IST" name="error validation" finished-at="2025-08-18T12:44:04 IST" duration-ms="24112">
+      <class name="SatyajitOjha.test.Errorvalidation">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:SatyajitOjha.test.Errorvalidation@757acd7b]" started-at="2025-08-18T12:43:40 IST" name="launchApplication" finished-at="2025-08-18T12:43:56 IST" duration-ms="16228" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- launchApplication -->
-        <test-method signature="Orderhistroy(java.util.HashMap)[pri:0, instance:SatyajitOjha.Errorvalidation@2aceadd4]" started-at="2025-08-02T13:33:49 IST" name="Orderhistroy" data-provider="getData" finished-at="2025-08-02T13:33:50 IST" duration-ms="650" status="PASS">
+        <test-method signature="Orderhistroy(java.util.HashMap)[pri:0, instance:SatyajitOjha.test.Errorvalidation@757acd7b]" started-at="2025-08-18T12:43:56 IST" name="Orderhistroy" data-provider="getData" finished-at="2025-08-18T12:43:57 IST" duration-ms="899" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -22,38 +22,102 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Orderhistroy -->
-        <test-method is-config="true" signature="close()[pri:0, instance:SatyajitOjha.Errorvalidation@2aceadd4]" started-at="2025-08-02T13:33:50 IST" name="close" finished-at="2025-08-02T13:33:50 IST" duration-ms="82" status="PASS">
+        <test-method is-config="true" signature="close()[pri:0, instance:SatyajitOjha.test.Errorvalidation@757acd7b]" started-at="2025-08-18T12:43:57 IST" name="close" finished-at="2025-08-18T12:43:57 IST" duration-ms="67" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- close -->
-        <test-method is-config="true" signature="launchApplication()[pri:0, instance:SatyajitOjha.Errorvalidation@2aceadd4]" started-at="2025-08-02T13:33:50 IST" name="launchApplication" finished-at="2025-08-02T13:33:51 IST" duration-ms="1795" status="PASS">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:SatyajitOjha.test.Errorvalidation@757acd7b]" started-at="2025-08-18T12:43:57 IST" name="launchApplication" finished-at="2025-08-18T12:43:59 IST" duration-ms="1543" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- launchApplication -->
-        <test-method signature="Orderhistroy(java.util.HashMap)[pri:0, instance:SatyajitOjha.Errorvalidation@2aceadd4]" started-at="2025-08-02T13:33:51 IST" name="Orderhistroy" data-provider="getData" finished-at="2025-08-02T13:33:52 IST" duration-ms="587" status="PASS">
+        <test-method signature="Orderhistroy(java.util.HashMap)[pri:0, instance:SatyajitOjha.test.Errorvalidation@757acd7b]" started-at="2025-08-18T12:43:59 IST" name="Orderhistroy" data-provider="getData" finished-at="2025-08-18T12:44:04 IST" duration-ms="5203" status="FAIL">
           <params>
             <param index="0">
               <value>
-                <![CDATA[{name=devil@xyz.com, itemname=IPHONE 13 PRO, password=123Password}]]>
+                <![CDATA[{name=devil@xz.com, itemname=IPHONE 13 PRO, password=123Password}]]>
               </value>
             </param>
           </params>
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"css selector","selector":"[routerlink*='/dashboard/myorders']"}
+  (Session info: chrome=139.0.7258.128)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.34.0', revision: '707dcb4246*'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '15.6', java.version: '21.0.5'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [08d4f7488f44ff5bfba3362d9a3a1f42, findElement {using=css selector, value=[routerlink*='/dashboard/myorders']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.128, chrome: {chromedriverVersion: 139.0.7258.68 (40ff94600b6e..., userDataDir: /var/folders/qh/3nn15rj146b...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49978}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:49978/devtoo..., se:cdpVersion: 139.0.7258.128, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 08d4f7488f44ff5bfba3362d9a3a1f42]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"[routerlink*='/dashboard/myorders']"}
+  (Session info: chrome=139.0.7258.128)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.34.0', revision: '707dcb4246*'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '15.6', java.version: '21.0.5'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [08d4f7488f44ff5bfba3362d9a3a1f42, findElement {using=css selector, value=[routerlink*='/dashboard/myorders']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.128, chrome: {chromedriverVersion: 139.0.7258.68 (40ff94600b6e..., userDataDir: /var/folders/qh/3nn15rj146b...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49978}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:49978/devtoo..., se:cdpVersion: 139.0.7258.128, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 08d4f7488f44ff5bfba3362d9a3a1f42
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:544)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:367)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:361)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy14.click(Unknown Source)
+at SatyajitOjha.Abstract.AbstractComponent.gotoOrderpage(AbstractComponent.java:56)
+at SatyajitOjha.test.Errorvalidation.Orderhistroy(Errorvalidation.java:42)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Orderhistroy -->
-        <test-method is-config="true" signature="close()[pri:0, instance:SatyajitOjha.Errorvalidation@2aceadd4]" started-at="2025-08-02T13:33:52 IST" name="close" finished-at="2025-08-02T13:33:52 IST" duration-ms="64" status="PASS">
+        <test-method is-config="true" signature="close()[pri:0, instance:SatyajitOjha.test.Errorvalidation@757acd7b]" started-at="2025-08-18T12:44:04 IST" name="close" finished-at="2025-08-18T12:44:04 IST" duration-ms="71" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- close -->
-      </class> <!-- SatyajitOjha.Errorvalidation -->
+      </class> <!-- SatyajitOjha.test.Errorvalidation -->
     </test> <!-- error validation -->
-    <test started-at="2025-08-02T13:33:45 IST" name="Submit order test" finished-at="2025-08-02T13:33:57 IST" duration-ms="12090">
-      <class name="SatyajitOjha.SubmitOrder">
-        <test-method is-config="true" signature="launchApplication()[pri:0, instance:SatyajitOjha.SubmitOrder@235834f2]" started-at="2025-08-02T13:33:45 IST" name="launchApplication" finished-at="2025-08-02T13:33:49 IST" duration-ms="3248" status="PASS">
+    <test started-at="2025-08-18T12:43:40 IST" name="Submit order test" finished-at="2025-08-18T12:44:04 IST" duration-ms="24467">
+      <class name="SatyajitOjha.test.SubmitOrder">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:SatyajitOjha.test.SubmitOrder@3d34d211]" started-at="2025-08-18T12:43:40 IST" name="launchApplication" finished-at="2025-08-18T12:43:56 IST" duration-ms="16221" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- launchApplication -->
-        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:SatyajitOjha.SubmitOrder@235834f2]" started-at="2025-08-02T13:33:49 IST" name="submitOrder" data-provider="getData" finished-at="2025-08-02T13:33:52 IST" duration-ms="3179" status="PASS">
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:SatyajitOjha.test.SubmitOrder@3d34d211]" started-at="2025-08-18T12:43:56 IST" name="submitOrder" data-provider="getData" finished-at="2025-08-18T12:43:58 IST" duration-ms="1987" status="FAIL">
           <params>
             <param index="0">
               <value>
@@ -61,33 +125,127 @@
               </value>
             </param>
           </params>
+          <exception class="org.openqa.selenium.ElementClickInterceptedException">
+            <message>
+              <![CDATA[element click intercepted: Element <button _ngcontent-mvk-c33="" routerlink="/dashboard/cart" class="btn btn-custom" style="margin-top: -10px;" tabindex="0">...</button> is not clickable at point (1229, 26). Other element would receive the click: <div _ngcontent-mvk-c31="" class="ngx-spinner-overlay ng-tns-c31-1 ng-trigger ng-trigger-fadeIn ng-star-inserted ng-animating" style="background-color: rgba(51, 51, 51, 0.8); z-index: 99999; position: fixed;">...</div>
+  (Session info: chrome=139.0.7258.128)
+Build info: version: '4.34.0', revision: '707dcb4246*'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '15.6', java.version: '21.0.5'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [2440df641be0337ce05cd0483c26ee1f, clickElement {id=f.45B55A150D1EE21F0D82B13744B8E151.d.C3702FFDD9582A70D71BC1256A3E1C76.e.89}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.128, chrome: {chromedriverVersion: 139.0.7258.68 (40ff94600b6e..., userDataDir: /var/folders/qh/3nn15rj146b...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49941}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:49941/devtoo..., se:cdpVersion: 139.0.7258.128, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on mac (2440df641be0337ce05cd0483c26ee1f)] -> xpath: //li/button[contains(.,'Cart')]]
+Session ID: 2440df641be0337ce05cd0483c26ee1f]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <button _ngcontent-mvk-c33="" routerlink="/dashboard/cart" class="btn btn-custom" style="margin-top: -10px;" tabindex="0">...</button> is not clickable at point (1229, 26). Other element would receive the click: <div _ngcontent-mvk-c31="" class="ngx-spinner-overlay ng-tns-c31-1 ng-trigger ng-trigger-fadeIn ng-star-inserted ng-animating" style="background-color: rgba(51, 51, 51, 0.8); z-index: 99999; position: fixed;">...</div>
+  (Session info: chrome=139.0.7258.128)
+Build info: version: '4.34.0', revision: '707dcb4246*'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '15.6', java.version: '21.0.5'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [2440df641be0337ce05cd0483c26ee1f, clickElement {id=f.45B55A150D1EE21F0D82B13744B8E151.d.C3702FFDD9582A70D71BC1256A3E1C76.e.89}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.128, chrome: {chromedriverVersion: 139.0.7258.68 (40ff94600b6e..., userDataDir: /var/folders/qh/3nn15rj146b...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49941}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:49941/devtoo..., se:cdpVersion: 139.0.7258.128, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on mac (2440df641be0337ce05cd0483c26ee1f)] -> xpath: //li/button[contains(.,'Cart')]]
+Session ID: 2440df641be0337ce05cd0483c26ee1f
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:544)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+at jdk.proxy2/jdk.proxy2.$Proxy14.click(Unknown Source)
+at SatyajitOjha.Abstract.AbstractComponent.gotocart(AbstractComponent.java:51)
+at SatyajitOjha.test.SubmitOrder.submitOrder(SubmitOrder.java:51)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.ElementClickInterceptedException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- submitOrder -->
-        <test-method is-config="true" signature="close()[pri:0, instance:SatyajitOjha.SubmitOrder@235834f2]" started-at="2025-08-02T13:33:52 IST" name="close" finished-at="2025-08-02T13:33:52 IST" duration-ms="59" status="PASS">
+        <test-method is-config="true" signature="close()[pri:0, instance:SatyajitOjha.test.SubmitOrder@3d34d211]" started-at="2025-08-18T12:43:58 IST" name="close" finished-at="2025-08-18T12:43:58 IST" duration-ms="64" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- close -->
-        <test-method is-config="true" signature="launchApplication()[pri:0, instance:SatyajitOjha.SubmitOrder@235834f2]" started-at="2025-08-02T13:33:52 IST" name="launchApplication" finished-at="2025-08-02T13:33:54 IST" duration-ms="2573" status="PASS">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:SatyajitOjha.test.SubmitOrder@3d34d211]" started-at="2025-08-18T12:43:58 IST" name="launchApplication" finished-at="2025-08-18T12:44:01 IST" duration-ms="2843" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- launchApplication -->
-        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:SatyajitOjha.SubmitOrder@235834f2]" started-at="2025-08-02T13:33:54 IST" name="submitOrder" data-provider="getData" finished-at="2025-08-02T13:33:57 IST" duration-ms="2845" status="PASS">
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:SatyajitOjha.test.SubmitOrder@3d34d211]" started-at="2025-08-18T12:44:01 IST" name="submitOrder" data-provider="getData" finished-at="2025-08-18T12:44:04 IST" duration-ms="3171" status="FAIL">
           <params>
             <param index="0">
               <value>
-                <![CDATA[{name=devil@xyz.com, itemname=IPHONE 13 PRO, password=123Password}]]>
+                <![CDATA[{name=devil@xz.com, itemname=IPHONE 13 PRO, password=123Password}]]>
               </value>
             </param>
           </params>
+          <exception class="java.lang.NullPointerException">
+            <message>
+              <![CDATA[Cannot invoke "org.openqa.selenium.WebElement.findElement(org.openqa.selenium.By)" because "item" is null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebElement.findElement(org.openqa.selenium.By)" because "item" is null
+at SatyajitOjha.pageobjects.Products.addProducttocart(Products.java:41)
+at SatyajitOjha.test.SubmitOrder.submitOrder(SubmitOrder.java:49)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.NullPointerException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- submitOrder -->
-        <test-method is-config="true" signature="close()[pri:0, instance:SatyajitOjha.SubmitOrder@235834f2]" started-at="2025-08-02T13:33:57 IST" name="close" finished-at="2025-08-02T13:33:57 IST" duration-ms="65" status="PASS">
+        <test-method is-config="true" signature="close()[pri:0, instance:SatyajitOjha.test.SubmitOrder@3d34d211]" started-at="2025-08-18T12:44:04 IST" name="close" finished-at="2025-08-18T12:44:04 IST" duration-ms="78" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- close -->
-      </class> <!-- SatyajitOjha.SubmitOrder -->
+      </class> <!-- SatyajitOjha.test.SubmitOrder -->
     </test> <!-- Submit order test -->
   </suite> <!-- Suite -->
 </testng-results>

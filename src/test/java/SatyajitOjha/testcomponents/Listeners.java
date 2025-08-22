@@ -1,5 +1,7 @@
 package SatyajitOjha.testcomponents;
 
+import java.io.IOException;
+
 import org.openqa.selenium.WebDriver;
 import org.testng.ITestContext;
 import org.testng.ITestListener;
@@ -8,9 +10,10 @@ import org.testng.ITestResult;
 import com.aventstack.extentreports.ExtentReports;
 import com.aventstack.extentreports.ExtentTest;
 
+
 import SatyajitOjha.resources.ExtentreportNG;
 
-public class Listeners implements ITestListener{
+public class Listeners extends BaseTest implements ITestListener{
 	ExtentTest test;
 	ExtentReports extent=ExtentreportNG.getReportobject();
 	@Override
@@ -30,9 +33,19 @@ public class Listeners implements ITestListener{
 	public void onTestFailure(ITestResult result) {
 		// TODO Auto-generated method stub
 		test.fail(result.getThrowable());
-		d=(WebDriver) result.getTestClass().getRealClass().getField("d").get(result.getInstance());
-		String filepath=null;
-		filepath=getScreenshot(result.getMethod().getMethodName(),d);
+		try {
+			d=(WebDriver) result.getTestClass().getRealClass().getField("d").get(result.getInstance());
+		} catch (Exception e) {
+			// TODO Auto-generated catch block
+		
+		}
+		  String filepath=null;
+		try {
+			filepath=getScreenshot(result.getMethod().getMethodName(),d);
+		} catch (IOException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
 				
 		test.addScreenCaptureFromPath(null, null);
 		ITestListener.super.onTestFailure(result);
@@ -64,8 +77,7 @@ public class Listeners implements ITestListener{
 
 	@Override
 	public void onFinish(ITestContext context) {
-		// TODO Auto-generated method stub
-		//ITestListener.super.onFinish(context);
+           extent.flush();
 	}
 
 }
